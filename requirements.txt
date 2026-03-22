@@ -1,0 +1,10 @@
+PyQt5
+pandas>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.1
+statsmodels>=0.14.0
+linearmodels>=5.3
+python-docx>=1.1.0
+matplotlib>=3.7.0
+openpyxl>=3.1.2
+seaborn>=0.13.0

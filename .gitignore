@@ -1,0 +1,33 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+
+# Data files
+*.csv
+*.xlsx
+
+# Temporary files
+tmp_smoke/
+tmp_smoke_runtime/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Other
+.codex/
+*.egg-info/
+dist/
+build/
